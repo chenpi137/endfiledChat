@@ -1,0 +1,416 @@
+
+/* Transparent background */
+yt-live-chat-renderer {
+  background-color: transparent !important;
+}
+
+yt-live-chat-ticker-renderer {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+yt-live-chat-author-chip #author-name {
+  background-color: transparent !important;
+}
+
+/* Hide scrollbar */
+yt-live-chat-item-list-renderer #items {
+  overflow: hidden !important;
+}
+
+yt-live-chat-item-list-renderer #item-scroller {
+  overflow: hidden !important;
+}
+
+yt-live-chat-text-message-renderer #content,
+yt-live-chat-membership-item-renderer #content {
+  overflow: visible !important;
+}
+
+/* Hide header and input */
+yt-live-chat-header-renderer,
+yt-live-chat-message-input-renderer {
+  display: none !important;
+}
+
+/* Hide unimportant messages */
+yt-live-chat-text-message-renderer[is-deleted],
+yt-live-chat-membership-item-renderer[is-deleted] {
+  display: none !important;
+}
+
+yt-live-chat-mode-change-message-renderer, 
+yt-live-chat-viewer-engagement-message-renderer, 
+yt-live-chat-restricted-participation-renderer {
+  display: none !important;
+}
+
+yt-live-chat-text-message-renderer a,
+yt-live-chat-membership-item-renderer a {
+  text-decoration: none !important;
+}
+
+/* Reduce side padding */
+yt-live-chat-text-message-renderer {
+  padding-left: 4px !important;
+  padding-right: 4px !important;
+}
+
+/* Outlines */
+yt-live-chat-renderer * {
+  /* text-shadow: -2px -2px #000000, -2px -1px #000000, -2px 0px #000000, -2px 1px #000000, -2px 2px #000000, -1px -2px #000000, -1px -1px #000000, -1px 0px #000000, -1px 1px #000000, -1px 2px #000000, 0px -2px #000000, 0px -1px #000000, 0px 0px #000000, 0px 1px #000000, 0px 2px #000000, 1px -2px #000000, 1px -1px #000000, 1px 0px #000000, 1px 1px #000000, 1px 2px #000000, 2px -2px #000000, 2px -1px #000000, 2px 0px #000000, 2px 1px #000000, 2px 2px #000000; */
+  font-family: "Imprima", "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE \8F6F \96C5 \9ED1 ", SimHei, Arial, sans-serif;
+  font-size: 18px !important;
+  line-height: 18px !important;
+}
+
+/* 正常头像相关 */
+yt-live-chat-text-message-renderer>yt-img-shadow img {
+  border-radius: 6px !important;
+  width: 41px !important;
+  height: 41px !important;
+}
+yt-live-chat-text-message-renderer>yt-img-shadow {
+  width: 70px !important;
+  height: 70px !important;
+  margin-top: 7px !important;
+  margin-left: 18px !important;
+  border-radius: 0 !important; /* 强制直角 */
+  -webkit-border-radius: 0 !important;
+  -moz-border-radius: 0 !important;
+  background-image: url("../img/ChatBox.png") !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-right: 6px !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+  border: none !important;
+  overflow: hidden !important;;
+}
+/* 用户名 */
+yt-live-chat-text-message-renderer #author-name,
+yt-live-chat-text-message-renderer yt-live-chat-author-badge-renderer[type="owner"] {
+  text-shadow: none !important; /* 去除描边 */
+}
+/* Channel names */
+/* yt-live-chat-text-message-renderer #author-name[type="owner"],
+yt-live-chat-text-message-renderer yt-live-chat-author-badge-renderer[type="owner"] {
+  color: #ffd600 !important;
+}
+
+yt-live-chat-text-message-renderer #author-name[type="moderator"],
+yt-live-chat-text-message-renderer yt-live-chat-author-badge-renderer[type="moderator"] {
+  color: #5e84f1 !important;
+}
+
+yt-live-chat-text-message-renderer #author-name[type="member"],
+yt-live-chat-text-message-renderer yt-live-chat-author-badge-renderer[type="member"] {
+  color: #0f9d58 !important;
+}
+
+yt-live-chat-text-message-renderer #author-name {
+  margin-top: 0px !important;
+  color: #cccccc !important;
+  font-size: 18px !important;
+  line-height: 20px !important;
+} */
+
+
+
+/* Hide badges */
+yt-live-chat-text-message-renderer #chat-badges {
+  
+  vertical-align: text-top !important;
+  display: none !important;
+}
+/* Messages */
+/* message 容器 */
+yt-live-chat-text-message-renderer #message {
+  color: #ffffff !important;
+
+  position: relative !important;
+  top: 10px !important;
+  left: -6px !important;
+  text-shadow: 0px 0px 5px rgb(0, 0, 0) !important;
+
+  /* 超出隐藏三件套，缺一不可 */
+  display: block !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-width: 15ch !important; /* 根据你的聊天框宽度调整 */
+}
+
+/* 子元素只继承颜色，不加任何限制 */
+yt-live-chat-text-message-renderer #message * {
+  font-family: "Misans Heavy", sans-serif;
+  font-size: 20px !important;
+  color: #ffffff !important;
+}
+yt-live-chat-text-message-renderer #content {
+  position: relative !important;
+}
+
+yt-live-chat-text-message-renderer #author-name, yt-live-chat-text-message-renderer yt-live-chat-author-badge-renderer[type="owner"] {
+  font-family: "Misans Heavy", sans-serif;
+  font-size: 16px !important;
+  position: absolute !important;
+  top: -4px !important;    /* 距顶部距离，按需调整 */
+  left: 6px !important;   /* 距左侧距离，按需调整 */
+  color: #ffffff !important;
+  opacity: 0.4 !important;
+  text-shadow: 0px 0px 5px rgb(0, 0, 0) !important; /* 文字外阴影核心 */
+    /* 核心限制样式 */
+  white-space: nowrap !important; /* 禁止文字换行 */
+  overflow: hidden !important; /* 超出部分隐藏 */
+  text-overflow: ellipsis !important; /* 超出部分显示省略号 */
+  max-width: 7ch !important; /* 最大宽度=18个中文字符（可调整） */
+  display: inline-block !important; /* 让 max-width: ch 生效 */
+}
+
+
+yt-live-chat-text-message-renderer #message .emoji {
+  width: auto !important;
+  height: 18px !important;
+}
+
+yt-live-chat-text-message-renderer #message .emoji.blc-large-emoji {
+  height: 36px !important;
+}
+
+
+
+/* Timestamps */
+yt-live-chat-text-message-renderer #timestamp {
+  display: none !important;
+  color: #999999 !important;
+  font-family: "Imprima", "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE \8F6F \96C5 \9ED1 ", SimHei, Arial, sans-serif;
+  font-size: 16px !important;
+  line-height: 16px !important;
+}
+
+/* Background colors */
+body {
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+yt-live-chat-text-message-renderer,
+yt-live-chat-text-message-renderer[is-highlighted] {
+  background-color: rgba(204, 204, 204, 0) !important;
+}
+
+yt-live-chat-text-message-renderer[author-type="owner"],
+yt-live-chat-text-message-renderer[author-type="owner"][is-highlighted] {
+  background-color: rgba(255, 214, 0, 0) !important;
+}
+
+yt-live-chat-text-message-renderer[author-type="moderator"],
+yt-live-chat-text-message-renderer[author-type="moderator"][is-highlighted] {
+  background-color: rgba(94, 132, 241, 0) !important;
+}
+
+yt-live-chat-text-message-renderer[author-type="member"],
+yt-live-chat-text-message-renderer[author-type="member"][is-highlighted] {
+  background-color: rgba(15, 157, 88, 0) !important;
+}
+
+/* SuperChat/Fan Funding Messages */
+yt-live-chat-paid-message-renderer {
+  margin: 4px 0 !important;
+  
+}
+
+yt-live-chat-paid-message-renderer #author-name,
+yt-live-chat-paid-message-renderer #author-name *,
+yt-live-chat-membership-item-renderer #header-content-inner-column,
+yt-live-chat-membership-item-renderer #header-content-inner-column * {
+  color: #ffffff !important;
+  font-family: "Changa One", "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE \8F6F \96C5 \9ED1 ", SimHei, Arial, sans-serif;
+  font-size: 20px !important;
+  line-height: 20px !important;
+}
+
+yt-live-chat-paid-message-renderer #purchase-amount,
+yt-live-chat-paid-message-renderer #purchase-amount *,
+yt-live-chat-membership-item-renderer #header-subtext,
+yt-live-chat-membership-item-renderer #header-subtext * {
+  color: #ffffff !important;
+  font-family: "Imprima", "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE \8F6F \96C5 \9ED1 ", SimHei, Arial, sans-serif;
+  font-size: 18px !important;
+  line-height: 18px !important;
+}
+
+yt-live-chat-paid-message-renderer #content,
+yt-live-chat-paid-message-renderer #content * {
+  color: #ffffff !important;
+  font-family: "Imprima", "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE \8F6F \96C5 \9ED1 ", SimHei, Arial, sans-serif;
+  font-size: 18px !important;
+  line-height: 18px !important;
+}
+
+yt-live-chat-membership-item-renderer #card,
+yt-live-chat-membership-item-renderer #header {
+  background-color: #0f9d58 !important;
+  margin: 4px 0 !important;
+}
+
+yt-live-chat-ticker-renderer {
+  display: none !important;
+}
+
+/* SuperChat Ticker */
+yt-live-chat-ticker-paid-message-item-renderer,
+yt-live-chat-ticker-paid-message-item-renderer *,
+yt-live-chat-ticker-sponsor-item-renderer,
+yt-live-chat-ticker-sponsor-item-renderer * {
+  color: #ffffff !important;
+  font-family: "Imprima", "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5FAE \8F6F \96C5 \9ED1 ", SimHei, Arial, sans-serif;
+}
+
+
+yt-live-chat-text-message-renderer{
+  width: 373px;
+  height: 76px;
+  background-image: url("../img/ChatBackground.png");
+}
+
+/* Animation */
+@keyframes anim {
+  0% { opacity: 0; translate: -200px; }
+  70% { opacity: 0.8; translate: 10px; }
+  100% { opacity: 1; translate: none; }
+}
+
+yt-live-chat-item-list-renderer #items > *{
+  animation: anim 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+
+yt-live-chat-item-list-renderer #items > *::after{
+  content: "";
+  position: absolute;
+  left: 7px;
+  border-radius: 5px;
+  top: 7px;
+  width: 97.9%;
+  height: 97%;
+  background-color: rgba(255, 255, 0, 1);
+  pointer-events: none;
+  animation: shine 1.5s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+
+
+
+@keyframes shine {
+  to{
+    height: 0%;
+  }
+}
+
+/*Debug*/
+/* yt-live-chat-text-message-renderer {
+  display: none !important;
+} */
+
+/* 给定位锚点 */
+yt-live-chat-paid-message-renderer {
+  position: relative !important;
+}
+
+yt-live-chat-paid-message-renderer #purchase-amount {
+  display: none !important; /* 初始隐藏，后面通过绝对定位显示 */
+}
+
+/* 把 purchase-amount 拉出正常流 */
+yt-live-chat-paid-message-renderer:has(#message:empty) #purchase-amount {
+  position: absolute !important;
+  font-family: "Misans Heavy", sans-serif;
+  /* 然后随便放，比如右上角 */
+  top: 50px !important;
+  right: 180px !important;
+  font-size: 22px !important;
+  /* 记得把 display: none 去掉（如果你之前隐藏了它） */
+  display: block !important;
+  color: rgb(64, 64, 64) !important;
+}
+
+
+#header.yt-live-chat-paid-message-renderer{
+  background-color: transparent !important;
+}
+#content.yt-live-chat-paid-message-renderer {
+  background-color: transparent !important;
+}
+yt-live-chat-paid-message-renderer, #card {
+  width: 381px;
+  height: 83px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-image: url("../img/ChatBackground_SuperChat.png");
+}
+
+yt-live-chat-membership-item-renderer {
+  display: none !important;
+}
+
+
+yt-live-chat-paid-message-renderer #author-name {
+  position: absolute !important;
+  left: 105px !important;
+  top: 19px !important;
+  font-family: "Misans Heavy", sans-serif;
+  color: rgb(61, 61, 61) !important;
+  font-size: 16px !important;
+  /*text-shadow: 0px 0px 1px rgb(0, 0, 0) !important; */ /* 文字外阴影核心 */
+    /* 核心限制样式 */
+  white-space: nowrap !important; /* 禁止文字换行 */
+  overflow: hidden !important; /* 超出部分隐藏 */
+  text-overflow: ellipsis !important; /* 超出部分显示省略号 */
+  max-width: 5cap !important; /* 最大宽度=18个中文字符（可调整） */
+  display: inline-block !important; /* 让 max-width: ch 生效 */
+}
+
+yt-live-chat-paid-message-renderer #message {
+  margin-left: 80px !important;
+  margin-bottom: 20px !important;
+  font-family: "Misans Heavy", sans-serif;
+  color: rgb(61, 61, 61) !important;
+  font-size: 20px !important;
+    /* 核心限制样式 */
+  white-space: nowrap !important; /* 禁止文字换行 */
+  overflow: hidden !important; /* 超出部分隐藏 */
+  text-overflow: ellipsis !important; /* 超出部分显示省略号 */
+  max-width: 16ch !important; /* 最大宽度=18个中文字符（可调整） */
+  display: inline-block !important; /* 让 max-width: ch 生效 */
+}
+
+
+yt-live-chat-paid-message-renderer #author-photo {
+  width: 70px !important;
+  height: 70px !important;
+  margin-top: 42px !important;
+  margin-left: 8px !important;
+  border-radius: 0 !important; /* 强制直角 */
+  -webkit-border-radius: 0 !important;
+  -moz-border-radius: 0 !important;
+  background-image: url("../img/ChatBox_SuperChat.png") !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-right: 6px !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+  border: none !important;
+  overflow: hidden !important;;
+}
+
